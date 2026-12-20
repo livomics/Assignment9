@@ -18,7 +18,7 @@ server <- function(input, output, session) {
     )
     
     ggplot(selected_gene_long, aes(x = Sample, y = TPM)) +
-      geom_bar(stat = "identity", fill = "darkred", border = "grey") +
+      geom_point(color = "darkred", size = 5) +
       labs(
         title = paste("Expression of", input$gene),
         x = "Samples",
